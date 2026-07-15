@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Support — CloudDrive FAQ</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark">CD</span>
+        <div class="brand-text">
+          <span class="brand-name">CloudDrive Support</span>
+          <span class="brand-sub">answers pulled from cosine-similarity match against the FAQ index</span>
+        </div>
+      </div>
+      <span class="status"><span class="status-dot"></span>online</span>
+    </header>
+
+    <main class="chat" id="chat">
+      <div class="msg bot">
+        <div class="bubble">
+          Hi, I'm the support assistant. Ask me anything about CloudDrive —
+          accounts, storage, billing, sharing, or the apps.
+        </div>
+      </div>
+    </main>
+
+    <form class="composer" id="composer" autocomplete="off">
+      <input
+        type="text"
+        id="input"
+        placeholder="Type your question…"
+        autocomplete="off"
+      />
+      <button type="submit" id="send">Send</button>
+    </form>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
